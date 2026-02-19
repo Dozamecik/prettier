@@ -42,7 +42,7 @@
     "bin"
   ],
   "dependencies": {
-    "@angular/compiler": "20.3.1",
+    "@angular/compiler": "20.3.16",
     "@babel/code-frame": "8.0.0-beta.2",
     "@babel/parser": "8.0.0-beta.2",
     "@babel/types": "8.0.0-beta.2",
@@ -64,7 +64,7 @@
     "css-units-list": "2.1.0",
     "dashify": "2.0.0",
     "deno-path-from-file-url": "0.0.4",
-    "diff": "8.0.2",
+    "diff": "8.0.3",
     "editorconfig": "0.15.3",
     "emoji-regex": "10.5.0",
     "escape-string-regexp": "5.0.0",
